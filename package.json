@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -p 5000",
+    "start": "next start -p 5000",
     "build": "next build",
-    "start": "next start",
     "lint": "next lint",
     "cypress:open": "cypress open"
   },
@@ -13,6 +13,7 @@
     "axios": "^1.6.7",
     "chart.js": "^4.4.3",
     "cookies-next": "^4.2.1",
+    "dotenv": "^16.4.7",
     "jose": "^5.2.3",
     "js-cookie": "^3.0.5",
     "jsonwebtoken": "^9.0.2",

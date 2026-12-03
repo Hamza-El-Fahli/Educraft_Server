@@ -9,7 +9,8 @@
 .well-known/
 # testing
 /coverage
-
+.env
+.env.local
 # next.js
 /.next/
 /out/
